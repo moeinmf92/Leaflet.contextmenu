@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مهندسین مشاور نقش آرا | خدمات نقشه‌برداری و ژئوماتیک</title>
+    <meta name="description" content="مهندسین مشاور نقش آرا - پیشرو در خدمات نقشه‌برداری، فتوگرامتری، هیدروگرافی و GIS از سال ۱۳۵۲">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+        }
+    }
+    </script>
+</head>
+<body>
+
+<!-- ======= NAVBAR ======= -->
+<nav id="navbar">
+    <div class="nav-inner">
+        <a href="#" class="nav-logo">
+            <div class="logo-mark">نآ</div>
+            <div class="logo-words">
+                <span class="logo-primary">نقش آرا</span>
+                <span class="logo-secondary">مهندسین مشاور</span>
+            </div>
+        </a>
+        <ul class="nav-links">
+            <li><a href="#about">درباره ما</a></li>
+            <li><a href="#services">خدمات</a></li>
+            <li><a href="#equipment">تجهیزات</a></li>
+            <li><a href="#activities">فعالیت‌ها</a></li>
+            <li><a href="#contact" class="nav-cta">تماس با ما</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="منو">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</nav>
+
+<div class="mobile-menu" id="mobile-menu">
+    <ul>
+        <li><a href="#about">درباره ما</a></li>
+        <li><a href="#services">خدمات</a></li>
+        <li><a href="#equipment">تجهیزات</a></li>
+        <li><a href="#activities">فعالیت‌ها</a></li>
+        <li><a href="#contact">تماس با ما</a></li>
+    </ul>
+</div>
+
+<!-- ======= HERO ======= -->
+<section id="hero">
+    <canvas id="globe-canvas"></canvas>
+
+    <div class="hero-hud hud-tl">
+        <div class="hud-line"><span class="hud-label">موقعیت</span><span class="hud-value">35.6892°N 51.3890°E</span></div>
+        <div class="hud-line"><span class="hud-label">وضعیت</span><span class="hud-value hud-active">فعال</span></div>
+    </div>
+    <div class="hero-hud hud-tr">
+        <div class="hud-line"><span class="hud-label">پروژه‌ها</span><span class="hud-value">+۱۰۰۰</span></div>
+        <div class="hud-line"><span class="hud-label">سال تجربه</span><span class="hud-value">+۵۰</span></div>
+    </div>
+
+    <div class="hero-content">
+        <div class="hero-eyebrow">
+            <span class="eyebrow-dot"></span>
+            از سال ۱۳۵۲
+            <span class="eyebrow-dot"></span>
+        </div>
+        <h1 class="hero-heading">
+            مهندسین مشاور
+            <br>
+            <span class="hero-brand">نقش آرا</span>
+        </h1>
+        <p class="hero-sub">پیشرو در خدمات نقشه‌برداری و اطلاعات مکانی</p>
+        <div class="hero-actions">
+            <a href="#services" class="btn-glow">کشف خدمات</a>
+            <a href="#contact" class="btn-ghost">تماس با ما</a>
+        </div>
+    </div>
+
+    <div class="hero-stats-bar">
+        <div class="hstat">
+            <span class="hstat-num" data-count="1000">0</span><span class="hstat-plus">+</span>
+            <span class="hstat-lbl">پروژه ملی</span>
+        </div>
+        <div class="hstat-sep"></div>
+        <div class="hstat">
+            <span class="hstat-num" data-count="50">0</span><span class="hstat-plus">+</span>
+            <span class="hstat-lbl">سال تجربه</span>
+        </div>
+        <div class="hstat-sep"></div>
+        <div class="hstat">
+            <span class="hstat-num" data-count="300">0</span><span class="hstat-plus">هزار+</span>
+            <span class="hstat-lbl">هکتار کاداستر</span>
+        </div>
+        <div class="hstat-sep"></div>
+        <div class="hstat">
+            <span class="hstat-num" data-count="600">0</span><span class="hstat-plus">هزار+</span>
+            <span class="hstat-lbl">هکتار عکسبرداری</span>
+        </div>
+    </div>
+
+    <div class="scroll-cue">
+        <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+    </div>
+</section>
+
+<!-- ======= ABOUT ======= -->
+<section id="about">
+    <div class="container">
+        <div class="sec-head reveal">
+            <span class="sec-tag">شرکت ما</span>
+            <h2 class="sec-title">درباره نقش آرا</h2>
+            <div class="sec-rule"></div>
+        </div>
+        <div class="about-layout">
+            <div class="about-timeline reveal">
+                <div class="tl-item">
+                    <div class="tl-side"><div class="tl-dot"></div><div class="tl-year">۱۳۵۲</div></div>
+                    <div class="tl-body"><h3>تاسیس شرکت</h3><p>تاسیس با نام استادیا توسط مهندس سیاح‌زاده با موضوع نقشه‌برداری، فتوگرامتری و کارتوگرافی و اخذ صلاحیت از سازمان برنامه و بودجه.</p></div>
+                </div>
+                <div class="tl-item">
+                    <div class="tl-side"><div class="tl-dot"></div><div class="tl-year">پس از انقلاب</div></div>
+                    <div class="tl-body"><h3>تغییر نام و ساختار</h3><p>تغییر نام از استادیا به نقش آرا و تبدیل نوع شرکت از مسئولیت محدود به سهامی خاص.</p></div>
+                </div>
+                <div class="tl-item tl-active">
+                    <div class="tl-side"><div class="tl-dot active"></div><div class="tl-year active">امروز</div></div>
+                    <div class="tl-body"><h3>نیم قرن پیشرفت</h3><p>با بیش از ۱۰۰۰ پروژه ملی، پیشکسوتان ژئوماتیک و نیروهای جوان متخصص با بروزترین تجهیزات در خدمت توسعه ایران.</p></div>
+                </div>
+            </div>
+            <div class="about-card-wrap reveal">
+                <div class="glass-card about-card">
+                    <div class="card-top-line"></div>
+                    <div class="about-quote">&ldquo;</div>
+                    <p>شرکت مهندسین مشاور نقش آرا با سابقه‌ای قریب به نیم قرن و انجام بیش از ۱۰۰۰ پروژه کوچک و بزرگ ملی، با پشتوانه تجربه پیشکسوتان عرصه علوم ژئوماتیک و نیروهای جوان و متخصص، و همچنین به‌کارگیری بروزترین تجهیزات تخصصی آماده ارائه هر گونه خدمات در حوزه علوم ژئوماتیکی است.</p>
+                    <div class="about-mini-stats">
+                        <div class="mini-s"><span class="mini-n">+۱۰۰۰</span><span class="mini-l">پروژه</span></div>
+                        <div class="mini-sep"></div>
+                        <div class="mini-s"><span class="mini-n">+۵۰</span><span class="mini-l">سال</span></div>
+                        <div class="mini-sep"></div>
+                        <div class="mini-s"><span class="mini-n">ملی</span><span class="mini-l">پروژه‌ها</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ======= SERVICES ======= -->
+<section id="services" class="sec-dark">
+    <div class="grid-bg"></div>
+    <div class="container">
+        <div class="sec-head reveal">
+            <span class="sec-tag">تخصص‌های ما</span>
+            <h2 class="sec-title">خدمات</h2>
+            <div class="sec-rule"></div>
+        </div>
+        <div class="services-grid">
+            <div class="svc-card reveal" style="--delay:0ms"><div class="svc-glow"></div><div class="svc-icon">🛰️</div><h3>فتوگرامتری و سنجش از دور</h3><ul><li>عکسبرداری و تحلیل اطلاعات ماهواره‌ای و GPS</li><li>طراحی خط تولید نقشه‌های پایگاهی</li><li>تهیه تصاویر ماهواره‌ای، هوایی و پهپاد</li><li>پردازش تصاویر و تشخیص الگو</li><li>مدل‌های رقومی ارتفاعی سه‌بعدی شهری</li></ul></div>
+            <div class="svc-card reveal" style="--delay:80ms"><div class="svc-glow"></div><div class="svc-icon">🗺️</div><h3>سیستم‌های اطلاعات مکانی (GIS)</h3><ul><li>امکان‌سنجی، نیازسنجی و طراحی استراتژی</li><li>ایجاد زیرساخت اطلاعات مکانی (SDI)</li><li>جمع‌آوری و یکپارچه‌سازی اطلاعات مکانی</li><li>پیاده‌سازی سامانه‌های WEBGIS</li><li>ایجاد پایگاه داده مکانی</li></ul></div>
+            <div class="svc-card reveal" style="--delay:160ms"><div class="svc-glow"></div><div class="svc-icon">⚓</div><h3>هیدروگرافی</h3><ul><li>عمق‌یابی و تهیه نقشه‌های هیدروگرافی</li><li>نقشه بستر رودخانه، سد، دریاچه و تالاب</li><li>نقشه‌های پوششی و اجرایی اسکله</li><li>پروژه‌های نورپردازی سواحل</li><li>نمونه‌برداری از بستر دریا</li></ul></div>
+            <div class="svc-card reveal" style="--delay:0ms"><div class="svc-glow"></div><div class="svc-icon">🛢️</div><h3>خطوط انتقال نفت و گاز</h3><ul><li>انجام مطالعات QRA</li><li>نقشه‌برداری خط لوله</li><li>مطالعات ژئوتکنیک و خاک‌شناسی</li><li>جمع‌آوری اطلاعات لرزه‌خیزی</li><li>مطالعات هیدرولوژیک</li></ul></div>
+            <div class="svc-card reveal" style="--delay:80ms"><div class="svc-glow"></div><div class="svc-icon">📋</div><h3>کاداستر</h3><ul><li>تهیه نقشه کاداستر جهت صدور سند مالکیت</li><li>بیش از ۳۰۰ هزار هکتار کاداستری</li><li>کاداستر شهری در حوزه املاک</li><li>طراحی سامانه اطلاعات مکانی</li></ul></div>
+            <div class="svc-card reveal" style="--delay:160ms"><div class="svc-glow"></div><div class="svc-icon">🧭</div><h3>ژئودزی و نقشه‌برداری زمینی</h3><ul><li>نقشه پروژه‌های بزرگ (مناطق آزاد، شهرک‌ها)</li><li>تعیین موقعیت ماهواره‌ای GPS, GLONASS</li><li>ترازیابی دقیق و ثقل‌سنجی</li><li>پیاده‌سازی و کنترل پروژه‌های عمرانی</li></ul></div>
+        </div>
+    </div>
+</section>
+
+<!-- ======= EQUIPMENT ======= -->
+<section id="equipment">
+    <div class="container">
+        <div class="sec-head reveal"><span class="sec-tag">زیرساخت فناوری</span><h2 class="sec-title">تجهیزات</h2><div class="sec-rule"></div></div>
+        <p class="eq-intro reveal">بهره‌گیری از پیشرفته‌ترین تجهیزات تخصصی نقشه‌برداری جهت تضمین دقت و کیفیت خدمات</p>
+        <div class="eq-categories">
+            <div class="eq-cat reveal"><div class="eq-cat-hd"><span class="eq-cat-icon">✈️</span><h3>هواپیما و پهپاد</h3></div><div class="eq-list"><div class="eq-row"><span class="eq-dot"></span><span>هواپیما Dornier 228</span></div><div class="eq-row"><span class="eq-dot"></span><span>پهپاد بال ثابت SenseFly eBee Plus</span></div><div class="eq-row"><span class="eq-dot"></span><span>پهپاد DJI Matrice 300 RTK</span></div><div class="eq-row"><span class="eq-dot"></span><span>پهپاد DJI Pro V1, V2</span></div></div></div>
+            <div class="eq-cat reveal"><div class="eq-cat-hd"><span class="eq-cat-icon">📷</span><h3>دوربین‌ها و سنجنده‌ها</h3></div><div class="eq-list"><div class="eq-row"><span class="eq-dot"></span><span>سنجنده اولتراکم Hasselblad H2 و XP</span></div><div class="eq-row"><span class="eq-dot"></span><span>دوربین رقومی متریک سمات</span></div><div class="eq-row"><span class="eq-dot"></span><span>دوربین هوایی CS10.000</span></div><div class="eq-row"><span class="eq-dot"></span><span>لیزر اسکن Pegasus و LMS-Z620</span></div></div></div>
+            <div class="eq-cat reveal"><div class="eq-cat-hd"><span class="eq-cat-icon">📡</span><h3>GPS و ابزار زمینی</h3></div><div class="eq-list"><div class="eq-row"><span class="eq-dot"></span><span>GPS مولتی‌فرکانس ComNav, South G1</span></div><div class="eq-row"><span class="eq-dot"></span><span>لوله‌یاب PL2000</span></div><div class="eq-row"><span class="eq-dot"></span><span>ترازیاب Leica</span></div><div class="eq-row"><span class="eq-dot"></span><span>اکوساندر 1600</span></div><div class="eq-row"><span class="eq-dot"></span><span>توتال استیشن Leica, Sanding</span></div></div></div>
+        </div>
+    </div>
+</section>
+
+<!-- ======= ACTIVITIES ======= -->
+<section id="activities" class="sec-dark">
+    <div class="container">
+        <div class="sec-head reveal"><span class="sec-tag">دستاوردها</span><h2 class="sec-title">اهم فعالیت‌ها</h2><div class="sec-rule"></div></div>
+        <div class="act-stats reveal">
+            <div class="act-card"><div class="act-icon">📍</div><div class="act-num" data-count="30000">0</div><div class="act-unit">کیلومتر</div><p>جمع‌آوری اطلاعات مکانی خطوط لوله</p></div>
+            <div class="act-card"><div class="act-icon">🛫</div><div class="act-num" data-count="600000">0</div><div class="act-unit">هکتار</div><p>عکسبرداری هوایی پهپادی و ناوگان</p></div>
+            <div class="act-card"><div class="act-icon">🗾</div><div class="act-num" data-count="1000000">0</div><div class="act-unit">هکتار</div><p>نقشه‌برداری زمینی مستقیم</p></div>
+            <div class="act-card"><div class="act-icon">📜</div><div class="act-num" data-count="300000">0</div><div class="act-unit">هکتار</div><p>کاداستر اراضی جهت صدور سند مالکیت</p></div>
+            <div class="act-card"><div class="act-icon">🌊</div><div class="act-num" data-count="50000">0</div><div class="act-unit">هکتار</div><p>عملیات هیدروگرافی</p></div>
+            <div class="act-card"><div class="act-icon">⛏️</div><div class="act-num" data-count="10000">0</div><div class="act-unit">هکتار</div><p>نقشه‌برداری معادن</p></div>
+        </div>
+        <div class="projects-section reveal">
+            <h3 class="projects-hd">سامانه‌های مکانی طراحی و پیاده‌سازی شده</h3>
+            <div class="projects-grid">
+                <div class="prj-card"><div class="prj-icon">🛢️</div><div class="prj-body"><h4>سامانه نقش خط</h4><p>سامانه اطلاعات مکانی شرکت خطوط لوله و مخابرات نفت ایران</p></div></div>
+                <div class="prj-card"><div class="prj-icon">🌿</div><div class="prj-body"><h4>سامانه LIS</h4><p>سامانه اطلاعات اراضی شرکت مناطق نفت‌خیز جنوب</p></div></div>
+                <div class="prj-card"><div class="prj-icon">💧</div><div class="prj-body"><h4>سامانه نقش آب</h4><p>سامانه اطلاعات مکانی مدیریت منابع آب ایران</p></div></div>
+                <div class="prj-card"><div class="prj-icon">⚗️</div><div class="prj-body"><h4>سامانه مس ایران</h4><p>سامانه اطلاعات مکانی صنایع ملی مس ایران</p></div></div>
+                <div class="prj-card"><div class="prj-icon">🔥</div><div class="prj-body"><h4>اتیلن غرب کشور</h4><p>مطالعات نیازسنجی سامانه جامع اطلاعات مکانی</p></div></div>
+                <div class="prj-card"><div class="prj-icon">🛤️</div><div class="prj-body"><h4>خطوط لوله نفت</h4><p>خدمات مهندسی تفضیلی بهینه‌سازی CPF و طراحی احداث</p></div></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ======= CONTACT ======= -->
+<section id="contact">
+    <div class="container">
+        <div class="sec-head reveal"><span class="sec-tag">ارتباط با ما</span><h2 class="sec-title">تماس با ما</h2><div class="sec-rule"></div></div>
+        <div class="contact-layout">
+            <div class="contact-info reveal">
+                <h3>اطلاعات تماس</h3>
+                <p class="contact-sub">برای مشاوره و همکاری با متخصصان ما در تماس باشید.</p>
+                <div class="contact-items">
+                    <div class="ci"><div class="ci-icon">📍</div><div class="ci-text"><span class="ci-lbl">آدرس</span><span class="ci-val">تهران، خیابان حافظ، خ رودسر، پلاک ۱۷، طبقه همکف</span></div></div>
+                    <div class="ci"><div class="ci-icon">📞</div><div class="ci-text"><span class="ci-lbl">تلفن</span><a href="tel:02188940583" class="ci-val ci-link">۰۲۱-۸۸۹۴۰۵۸۳</a></div></div>
+                    <div class="ci"><div class="ci-icon">✉️</div><div class="ci-text"><span class="ci-lbl">ایمیل</span><a href="mailto:info@naghsharaco.com" class="ci-val ci-link">info@naghsharaco.com</a></div></div>
+                </div>
+                <div class="contact-actions">
+                    <a href="tel:02188940583" class="btn-glow">تماس مستقیم</a>
+                    <a href="mailto:info@naghsharaco.com" class="btn-ghost">ارسال ایمیل</a>
+                </div>
+            </div>
+            <div class="contact-form-wrap reveal">
+                <div class="glass-card">
+                    <h3>ارسال پیام</h3>
+                    <form id="contact-form" novalidate>
+                        <div class="form-row">
+                            <div class="fg"><label for="name">نام و نام خانوادگی</label><input type="text" id="name" name="name" placeholder="نام شما" required></div>
+                            <div class="fg"><label for="phone">شماره تماس</label><input type="tel" id="phone" name="phone" placeholder="09xxxxxxxxx"></div>
+                        </div>
+                        <div class="fg"><label for="email">ایمیل</label><input type="email" id="email" name="email" placeholder="example@email.com"></div>
+                        <div class="fg"><label for="subject">موضوع</label><input type="text" id="subject" name="subject" placeholder="موضوع پیام"></div>
+                        <div class="fg"><label for="message">پیام</label><textarea id="message" name="message" rows="4" placeholder="پیام خود را بنویسید..."></textarea></div>
+                        <button type="submit" class="form-btn">ارسال پیام ←</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ======= FOOTER ======= -->
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="nav-logo" style="margin-bottom:16px"><div class="logo-mark">نآ</div><div class="logo-words"><span class="logo-primary">نقش آرا</span><span class="logo-secondary">مهندسین مشاور</span></div></div>
+                <p>ارائه‌دهنده خدمات تخصصی نقشه‌برداری، فتوگرامتری، هیدروگرافی و GIS از سال ۱۳۵۲.</p>
+            </div>
+            <div class="footer-col"><h4>دسترسی سریع</h4><ul><li><a href="#about">درباره ما</a></li><li><a href="#services">خدمات</a></li><li><a href="#equipment">تجهیزات</a></li><li><a href="#activities">فعالیت‌ها</a></li><li><a href="#contact">تماس با ما</a></li></ul></div>
+            <div class="footer-col"><h4>خدمات اصلی</h4><ul><li><a href="#services">فتوگرامتری</a></li><li><a href="#services">سیستم‌های GIS</a></li><li><a href="#services">هیدروگرافی</a></li><li><a href="#services">کاداستر</a></li><li><a href="#services">ژئودزی</a></li></ul></div>
+            <div class="footer-contact"><h4>اطلاعات تماس</h4><div class="fci"><span>📍</span><span>تهران، خیابان حافظ، خ رودسر، پلاک ۱۷</span></div><div class="fci"><span>📞</span><a href="tel:02188940583">۰۲۱-۸۸۹۴۰۵۸۳</a></div><div class="fci"><span>✉️</span><a href="mailto:info@naghsharaco.com">info@naghsharaco.com</a></div></div>
+        </div>
+        <div class="footer-bar">
+            <p>© ۱۴۰۵ مهندسین مشاور نقش آرا. تمامی حقوق محفوظ است.</p>
+            <p>پیشرو در ژئوماتیک ایران از ۱۳۵۲</p>
+        </div>
+    </div>
+</footer>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
